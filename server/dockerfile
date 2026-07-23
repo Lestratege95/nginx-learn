@@ -1,0 +1,15 @@
+FROM node:16
+
+WORKDIR /Users/augustin/Documents/ressources/projet/educatif/learning-nginx/server/dockerfile
+
+COPY package*.json ./
+
+
+RUN npm install
+
+
+COPY . .
+
+EXPOSE 7777
+
+CMD [ "npm", "run", "start" ]
